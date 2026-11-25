@@ -1,0 +1,26 @@
+# Web (Node/Vite)
+Web/node_modules/
+Web/dist/
+Web/.env
+Web/.env.local
+
+# Desktop (CMake/Qt)
+Desktop/cmake-build-debug/
+Desktop/cmake-build-release/
+Desktop/build/
+Desktop/build-*/
+
+# Mobile
+Mobile/node_modules/
+Mobile/build/
+Mobile/.env
+Mobile/.env.local
+
+# Legacy reference material (original 2022 Electron app, not part of this project)
+Orig4Reference/
+
+# OS/editor
+.DS_Store
+*.swp
+.vscode/
+.idea/

@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "./theme.css";
+
+/* Shared subtle-border treatment for surface components (Card, Paper, ...)
+   -- one definition so they can't drift apart from each other again. */
+@utility border-subtle {
+    @apply border border-border;
+}
+
+/* Money and dates line up in columns. */
+@utility tabular {
+    font-variant-numeric: tabular-nums;
+}
+
+@layer base {
+    html, body, #root {
+        height: 100%;
+    }
+    body {
+        @apply bg-background text-foreground font-sans antialiased;
+    }
+    ::selection {
+        @apply bg-blue/40;
+    }
+    * {
+        scrollbar-width: thin;
+        scrollbar-color: var(--color-border-strong) transparent;
+    }
+    input[type="date"]::-webkit-calendar-picker-indicator {
+        filter: invert(0.7);
+        cursor: pointer;
+    }
+}
